@@ -1,0 +1,250 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<title>The Great Shift – FPL tracker</title>
+<meta name="claude:search" content="A fantasy football mini-league tracker called The Great Shift for five friends. Shows the league table, a pitch-style lane chart of total points, and the latest gameweek scores. Looks like a mown football pitch with chalk lines.">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:wght@600;800&family=Instrument+Sans:wght@400;600&display=swap">
+<style>
+:root{
+  --bg:#f2f4ee;--ink:#14231a;--muted:#5b6b60;--line:#cfd6c9;--card:#fbfcf9;
+  --grass1:#2f7d46;--grass2:#2a7340;--chalk:#f4f7ef;--gold:#e8b923;--low:#c4573a;
+  box-sizing:border-box;padding-top:env(safe-area-inset-top,0px);padding-bottom:env(safe-area-inset-bottom,0px);
+  color-scheme:light;
+}
+@media (prefers-color-scheme:dark){:root:not([data-theme="light"]){
+  --bg:#0e1912;--ink:#e8efe6;--muted:#93a498;--line:#26382c;--card:#142219;
+  --grass1:#235f36;--grass2:#1f562f;--chalk:#dfe8da;color-scheme:dark;}}
+:root[data-theme="dark"]{
+  --bg:#0e1912;--ink:#e8efe6;--muted:#93a498;--line:#26382c;--card:#142219;
+  --grass1:#235f36;--grass2:#1f562f;--chalk:#dfe8da;color-scheme:dark;}
+html{scroll-padding-top:env(safe-area-inset-top,0px)}
+*{box-sizing:border-box}
+body{margin:0;background:var(--bg);color:var(--ink);font:400 16px/1.5 "Instrument Sans",system-ui,sans-serif}
+main{max-width:860px;margin:0 auto;padding:28px 18px 56px}
+h1{font:800 clamp(2.2rem,8vw,3.6rem)/1 "Bricolage Grotesque",system-ui,sans-serif;margin:0 0 8px;letter-spacing:-.02em}
+h2{font:600 1.25rem/1.2 "Bricolage Grotesque",system-ui,sans-serif;margin:40px 0 6px}
+.sub{color:var(--muted);margin:0 0 20px;max-width:60ch}
+.lead{font:600 1.15rem/1.4 "Instrument Sans",sans-serif;margin:0 0 22px}
+.pitch{position:relative;border-radius:10px;overflow:hidden;border:2px solid var(--chalk);
+  background:repeating-linear-gradient(90deg,var(--grass1) 0 10%,var(--grass2) 10% 20%);padding:6px 0 0}
+.pitch::before{content:"";position:absolute;left:50%;top:0;bottom:26px;border-left:2px solid var(--chalk);opacity:.55}
+.lane{position:relative;height:48px;border-bottom:1px dashed rgba(244,247,239,.28)}
+.dot{position:absolute;top:7px;transform:translateX(-50%);display:flex;align-items:center;gap:8px;white-space:nowrap}
+.ball{width:32px;height:32px;border-radius:50%;background:#f7f7f2;border:2px solid #14231a;display:grid;place-items:center;
+  font:800 .8rem "Bricolage Grotesque",sans-serif;color:#14231a;flex:none}
+.lane.first .ball{background:var(--gold)}
+.tag{color:#fff;font-weight:600;font-size:.9rem;text-shadow:0 1px 2px rgba(0,0,0,.55)}
+.axis{position:relative;height:26px;color:var(--chalk);font-size:.78rem}
+.axis span{position:absolute;top:5px;transform:translateX(-50%)}
+.note{color:var(--muted);font-size:.85rem;margin:8px 0 0}
+.scroll{overflow-x:auto;border:1px solid var(--line);border-radius:10px;background:var(--card)}
+table{width:100%;border-collapse:collapse;min-width:560px}
+th,td{padding:12px 14px;text-align:right;border-bottom:1px solid var(--line);white-space:nowrap}
+th{font-weight:600;color:var(--muted);font-size:.85rem}
+th:nth-child(-n+2),td:nth-child(-n+2){text-align:left}
+tr:last-child td{border-bottom:0}
+td.rk{font:800 1.2rem "Bricolage Grotesque",sans-serif;width:44px}
+td small{display:block;color:var(--muted);font-size:.8rem}
+.tot{font:800 1.2rem "Bricolage Grotesque",sans-serif}
+.gw{display:grid;grid-template-columns:130px 1fr 36px;gap:10px;align-items:center;margin:8px 0}
+.gw .bar{height:18px;border-radius:4px;background:var(--grass1)}
+.gw.best .bar{background:var(--gold)}.gw.worst .bar{background:var(--low)}
+.gw b{text-align:right}
+.badges{display:flex;flex-wrap:wrap;gap:10px;margin-top:14px}
+.badge{background:var(--card);border:1px solid var(--line);border-radius:8px;padding:10px 14px;font-size:.92rem}
+.badge b{display:block;font-size:1.05rem}
+
+.mv{font-weight:600;font-size:.85rem;width:52px}.up{color:#2f9e55}.dn{color:var(--low)}.eq{color:var(--muted)}
+.upd{margin-top:40px;border:1px dashed var(--line);border-radius:10px;padding:16px;background:var(--card)}
+.upd textarea{width:100%;height:110px;background:var(--bg);color:var(--ink);border:1px solid var(--line);border-radius:6px;padding:8px;font:13px/1.4 ui-monospace,monospace}
+.upd input{width:90px;padding:8px;border:1px solid var(--line);border-radius:6px;background:var(--bg);color:var(--ink);font:inherit}
+.upd button{padding:9px 16px;border:0;border-radius:6px;background:var(--grass1);color:#fff;font:600 1rem "Instrument Sans",sans-serif;cursor:pointer}
+.upd button:focus-visible,.upd input:focus-visible,.upd textarea:focus-visible{outline:3px solid var(--gold);outline-offset:2px}
+.upd a{color:inherit}#msg{margin:10px 0 0;font-weight:600}
+.chart{background:var(--card);border:1px solid var(--line);border-radius:10px;padding:10px;overflow-x:auto}
+.chart svg{width:100%;min-width:480px;height:auto;display:block}
+.chart text{fill:var(--ink);font:12px "Instrument Sans",sans-serif}.chart .ax{fill:var(--muted)}
+footer{margin-top:40px;color:var(--muted);font-size:.88rem;max-width:62ch}
+.form{font-size:.85rem;color:var(--muted)}
+.grid{min-width:0;width:auto}
+.grid th,.grid td{padding:5px 6px;text-align:center;font-size:.82rem;min-width:30px}
+.grid th:first-child,.grid td:first-child{text-align:left;position:sticky;left:0;background:var(--card);z-index:1;min-width:120px;font-weight:600;border-right:1px solid var(--line)}
+.grid td.c{position:relative;font-variant-numeric:tabular-nums}
+.grid .t{font-weight:600;background:var(--card)}
+.chip{display:block;font-size:.62rem;font-weight:800;color:#14231a;background:var(--gold);border-radius:3px;line-height:1.3;margin-top:1px}
+.hit{box-shadow:inset 0 0 0 2px var(--low)}
+.pill{display:inline-block;padding:2px 8px;border-radius:99px;font-size:.78rem;margin:1px 2px;border:1px solid var(--line);color:var(--muted)}
+.pill.used{background:var(--gold);color:#14231a;border-color:var(--gold);font-weight:600}
+.key{font-size:.85rem;color:var(--muted);margin:8px 0 0}
+.stats td,.stats th{text-align:center}.stats th:first-child,.stats td:first-child{text-align:left}
+</style>
+</head>
+<body>
+<main>
+  <h1 id="title">The Great Shift</h1>
+  <p class="lead" id="lead"></p>
+  <p class="sub" id="stamp">Loading…</p>
+
+  <h2>Overall standings</h2>
+  <div class="pitch" id="pitch" role="img" aria-label="Total points for each manager shown as positions on a football pitch"></div>
+  <p class="note">Each ball is a manager, placed by total points. The axis doesn’t start at zero, so small gaps are visible.</p>
+  <div class="scroll" style="margin-top:16px"><table>
+    <thead><tr><th></th><th>Move</th><th>Team</th><th>Last GW</th><th>Last 5</th><th>Total</th><th>Behind leader</th></tr></thead>
+    <tbody id="rows"></tbody>
+  </table></div>
+
+  <h2>Position by gameweek</h2>
+  <p class="sub">Where each manager sat in the league after every gameweek. Higher is better.</p>
+  <div id="pos"></div>
+
+  <h2>Transfers and chips</h2>
+  <p class="sub">The number in each box is how many transfers were made that week. A red outline means a points hit was taken. A gold tag shows the chip played.</p>
+  <div class="scroll" id="trgrid"></div>
+  <p class="key">WC Wildcard · FH Free Hit · BB Bench Boost · TC Triple Captain</p>
+
+  <h2>Chips left</h2>
+  <p class="sub" id="chipsub"></p>
+  <div class="scroll" id="chips"></div>
+
+  <h2>Points lost on the bench</h2>
+  <p class="sub">Points scored by players who weren’t in the starting eleven. Weeks where Bench Boost was played don’t count as lost, because those points were scored.</p>
+  <div class="scroll" id="bench"></div>
+
+  <h2>Season stats</h2>
+  <div class="scroll" id="stats"></div>
+
+  <h2>Latest gameweek</h2>
+  <div id="gws"></div>
+
+  <footer>Scores are net of transfer hits. Data comes from the official Fantasy Premier League feed and refreshes automatically once a day.</footer>
+</main>
+<script>
+const COLS=["#e8b923","#3b82c4","#c4573a","#8a5cc2","#2a9d8f","#d6609c","#7a8b3a","#555fa8"];
+const CHIPS=[["wildcard","WC","Wildcard"],["freehit","FH","Free Hit"],["bboost","BB","Bench Boost"],["3xc","TC","Triple Captain"]];
+const RESET=19;
+const $=id=>document.getElementById(id);
+const esc=s=>String(s).replace(/[&<>"']/g,c=>({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;","'":"&#39;"}[c]));
+const initials=n=>n.split(" ").map(w=>w[0]).join("").slice(0,2);
+const at=(m,g)=>m.history.find(h=>h.gw===g);
+const sum=(m,f)=>m.history.reduce((a,h)=>a+(h[f]||0),0);
+const chipName=c=>(CHIPS.find(x=>x[0]===c)||[c,c,c]);
+
+function grid(M,gws,cell,endHead,endCell){
+  let h='<table class="grid"><thead><tr><th>Manager</th>'+gws.map(g=>'<th>'+g+'</th>').join("")+'<th>'+endHead+'</th></tr></thead><tbody>';
+  M.forEach(m=>{h+='<tr><td>'+esc(m.mgr)+'</td>'+gws.map(g=>cell(m,g)).join("")+'<td class="t">'+endCell(m)+'</td></tr>';});
+  return h+'</tbody></table>';
+}
+
+function render(D){
+  const gws=[...new Set(D.entries.flatMap(m=>m.history.map(h=>h.gw)))].sort((a,b)=>a-b);
+  const G=gws[gws.length-1], P=gws[gws.length-2];
+  document.title=D.league+" – FPL tracker"; $("title").textContent=D.league;
+  const M=D.entries.map(m=>{
+    const chipAt={};(m.chips||[]).forEach(c=>chipAt[c.gw]=c.name);
+    return {...m,chipAt,cur:at(m,G)||{pts:0,total:0,bench:0,cost:0,tr:0},prev:P?at(m,P):null};
+  });
+  M.sort((a,b)=>b.cur.total-a.cur.total);
+  const prevRank={};[...M].sort((a,b)=>((b.prev||{}).total||0)-((a.prev||{}).total||0)).forEach((m,i)=>prevRank[m.id]=i+1);
+  const first=M[0], second=M[1];
+  $("lead").textContent=second?first.mgr+" leads by "+(first.cur.total-second.cur.total)+" points over "+second.mgr+".":first.mgr+" leads.";
+  $("stamp").textContent="After gameweek "+G+" · updated "+new Date(D.updated).toLocaleString("en-GB",{weekday:"short",day:"numeric",month:"short",hour:"2-digit",minute:"2-digit"})+".";
+
+  // pitch
+  const tots=M.map(m=>m.cur.total), mn=Math.min(...tots), mx=first.cur.total, span=mx-mn;
+  const lo=Math.floor((mn-10)/20)*20, hi=Math.ceil((mx+Math.max(40,span*.5))/20)*20, step=(hi-lo)>140?50:20;
+  const pos=t=>((t-lo)/(hi-lo))*100;
+  let p="";
+  M.forEach((m,i)=>{p+='<div class="lane'+(i===0?' first':'')+'"><div class="dot" style="left:'+pos(m.cur.total)+'%"><span class="ball">'+esc(initials(m.mgr))+'</span><span class="tag">'+esc(m.mgr)+' · '+m.cur.total+'</span></div></div>';});
+  let ax='<div class="axis">';
+  for(let t=Math.ceil(lo/step)*step;t<=hi;t+=step)ax+='<span style="left:'+pos(t)+'%">'+t+'</span>';
+  $("pitch").innerHTML=p+ax+'</div>';
+
+  // table
+  $("rows").innerHTML=M.map((m,i)=>{
+    const d=P?prevRank[m.id]-(i+1):0;
+    const mv=d>0?'<span class="up">▲ '+d+'</span>':d<0?'<span class="dn">▼ '+(-d)+'</span>':'<span class="eq">–</span>';
+    const l5=m.history.slice(-5).map(h=>h.pts);
+    return '<tr><td class="rk">'+(i+1)+'</td><td class="mv">'+mv+'</td><td>'+esc(m.team)+'<small>'+esc(m.mgr)+'</small></td><td>'+m.cur.pts+'</td><td class="form">'+l5.reduce((a,b)=>a+b,0)+'<small>'+l5.join(" ")+'</small></td><td class="tot">'+m.cur.total+'</td><td>'+(i===0?'–':'−'+(first.cur.total-m.cur.total))+'</td></tr>';
+  }).join("");
+
+  // position by gameweek (rank within league after each GW)
+  const N=M.length, rk={};
+  gws.forEach(g=>{[...M].sort((a,b)=>((at(b,g)||{}).total||0)-((at(a,g)||{}).total||0)).forEach((m,i)=>{(rk[m.id]=rk[m.id]||{})[g]=i+1;});});
+  if(gws.length>=2){
+    const W=720,H=60+N*44,mg={l:34,r:130,t:20,b:30};
+    const X=g=>mg.l+((g-gws[0])/(G-gws[0]))*(W-mg.l-mg.r), Y=r=>mg.t+((r-1)/(N-1||1))*(H-mg.t-mg.b);
+    let s='<svg viewBox="0 0 '+W+' '+H+'" role="img" aria-label="League position after each gameweek">';
+    for(let r=1;r<=N;r++)s+='<line x1="'+mg.l+'" x2="'+(W-mg.r)+'" y1="'+Y(r)+'" y2="'+Y(r)+'" stroke="currentColor" opacity=".12"/><text class="ax" x="'+(mg.l-10)+'" y="'+(Y(r)+4)+'" text-anchor="end">'+r+'</text>';
+    const k=Math.ceil(gws.length/10);
+    gws.forEach((g,i)=>{if(i%k===0||g===G)s+='<text class="ax" x="'+X(g)+'" y="'+(H-8)+'" text-anchor="middle">GW'+g+'</text>';});
+    M.forEach((m,i)=>{
+      const c=COLS[i%COLS.length], pts=gws.map(g=>X(g)+","+Y(rk[m.id][g]));
+      s+='<polyline fill="none" stroke="'+c+'" stroke-width="2.5" stroke-linejoin="round" points="'+pts.join(" ")+'"/>';
+      gws.forEach(g=>{s+='<circle cx="'+X(g)+'" cy="'+Y(rk[m.id][g])+'" r="3" fill="'+c+'"/>';});
+      const q=pts[pts.length-1].split(",");
+      s+='<text x="'+(+q[0]+10)+'" y="'+(+q[1]+4)+'">'+esc(m.mgr)+'</text>';
+    });
+    $("pos").innerHTML='<div class="chart">'+s+'</svg></div>';
+  } else $("pos").innerHTML='<p class="note">This chart appears once two gameweeks have been played.</p>';
+
+  // transfers + chips grid
+  const maxTr=Math.max(1,...M.flatMap(m=>m.history.map(h=>h.tr||0)));
+  $("trgrid").innerHTML=grid(M,gws,(m,g)=>{
+    const h=at(m,g); if(!h)return '<td class="c">·</td>';
+    const a=h.tr?(0.15+0.6*Math.min(h.tr,5)/Math.min(maxTr,5)):0;
+    const ch=m.chipAt[g]?'<span class="chip" title="'+esc(chipName(m.chipAt[g])[2])+'">'+chipName(m.chipAt[g])[1]+'</span>':'';
+    return '<td class="c'+(h.cost>0?' hit':'')+'" style="background:rgba(47,125,70,'+a.toFixed(2)+')" title="GW'+g+': '+h.tr+' transfers'+(h.cost?', −'+h.cost+' pts':'')+'">'+h.tr+ch+'</td>';
+  },"Total",m=>sum(m,"tr")+(sum(m,"cost")?'<small> −'+sum(m,"cost")+'</small>':''));
+
+  // chips left
+  const half=G<=RESET?1:2;
+  $("chipsub").textContent=half===1
+    ? "Each chip can be played once before the gameweek "+RESET+" deadline and once after it. Anything unused from the first set is lost when the chips reset."
+    : "The chips have reset. Each chip can be played once more before the end of the season.";
+  let ch='<table class="stats"><thead><tr><th>Manager</th>'+CHIPS.map(c=>'<th>'+c[2]+'</th>').join("")+'<th>Left before '+(half===1?'reset':'season end')+'</th></tr></thead><tbody>';
+  M.forEach(m=>{
+    let left=0;
+    ch+='<tr><td>'+esc(m.mgr)+'</td>';
+    CHIPS.forEach(c=>{
+      const u=(m.chips||[]).filter(x=>x.name===c[0]).map(x=>x.gw).sort((a,b)=>a-b);
+      const h1=u.find(g=>g<=RESET), h2=u.find(g=>g>RESET);
+      if((half===1&&h1===undefined)||(half===2&&h2===undefined))left++;
+      const pill=(v,l)=>'<span class="pill'+(v!==undefined?' used':'')+'">'+l+': '+(v!==undefined?'GW'+v:(l==="2nd"&&half===1?'not open':'available'))+'</span>';
+      ch+='<td>'+pill(h1,"1st")+pill(h2,"2nd")+'</td>';
+    });
+    ch+='<td class="tot">'+left+' of 4</td></tr>';
+  });
+  $("chips").innerHTML=ch+'</tbody></table>';
+
+  // bench
+  const lost=m=>m.history.reduce((a,h)=>a+(m.chipAt[h.gw]==="bboost"?0:(h.bench||0)),0);
+  const maxB=Math.max(1,...M.flatMap(m=>m.history.map(h=>h.bench||0)));
+  $("bench").innerHTML=grid(M,gws,(m,g)=>{
+    const h=at(m,g); if(!h)return '<td class="c">·</td>';
+    if(m.chipAt[g]==="bboost")return '<td class="c" title="Bench Boost: bench points were scored"><span class="chip">BB</span></td>';
+    return '<td class="c" style="background:rgba(196,87,58,'+(0.08+0.6*(h.bench||0)/maxB).toFixed(2)+')">'+(h.bench||0)+'</td>';
+  },"Lost",m=>lost(m));
+
+  // season stats
+  const rows=M.map(m=>{
+    const ps=m.history.map(h=>h.pts), bestG=m.history.reduce((a,h)=>h.pts>a.pts?h:a,m.history[0]), worstG=m.history.reduce((a,h)=>h.pts<a.pts?h:a,m.history[0]);
+    let w=0;gws.forEach(g=>{const t=Math.max(...M.map(x=>(at(x,g)||{pts:-1e9}).pts));if((at(m,g)||{pts:-1e9}).pts===t)w++;});
+    return {m,avg:(ps.reduce((a,b)=>a+b,0)/ps.length).toFixed(1),best:bestG,worst:worstG,w,tr:sum(m,"tr"),cost:sum(m,"cost"),lost:lost(m),chips:(m.chips||[]).length};
+  });
+  $("stats").innerHTML='<table class="stats"><thead><tr><th>Manager</th><th>Avg per GW</th><th>Best GW</th><th>Worst GW</th><th>GW wins</th><th>Transfers</th><th>Points on hits</th><th>Bench lost</th><th>Chips used</th></tr></thead><tbody>'+
+    rows.map(r=>'<tr><td>'+esc(r.m.mgr)+'</td><td>'+r.avg+'</td><td>'+r.best.pts+' <small>GW'+r.best.gw+'</small></td><td>'+r.worst.pts+' <small>GW'+r.worst.gw+'</small></td><td>'+r.w+'</td><td>'+r.tr+'</td><td>'+r.cost+'</td><td>'+r.lost+'</td><td>'+r.chips+'</td></tr>').join("")+'</tbody></table>';
+
+  // latest GW
+  const best=Math.max(...M.map(m=>m.cur.pts)), worst=Math.min(...M.map(m=>m.cur.pts));
+  $("gws").innerHTML=[...M].sort((a,b)=>b.cur.pts-a.cur.pts).map(m=>'<div class="gw'+(m.cur.pts===best?' best':m.cur.pts===worst?' worst':'')+'"><span>'+esc(m.mgr)+'</span><div><div class="bar" style="width:'+Math.max(2,m.cur.pts/(best||1)*100)+'%"></div></div><b>'+m.cur.pts+'</b></div>').join("");
+}
+fetch("data.json?v="+Date.now()).then(r=>{if(!r.ok)throw 0;return r.json();}).then(render).catch(e=>{
+  $("stamp").textContent="No data yet. In the repository, open the Actions tab and run “Update FPL data”.";
+  console.error(e);
+});
+</script>
+</body>
+</html>
