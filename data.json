@@ -1,129 +1,129 @@
 {
  "league": "The Great Shift",
- "updated": "2026-12-13T07:54+00:00",
+ "updated": "2026-12-14T08:13+00:00",
  "entries": [
   {
-   "id": 3760404,
-   "team": "Kyle Josephs Army",
-   "mgr": "Alfie Harker",
+   "id": 6796606,
+   "team": "It Can FC",
+   "mgr": "Sam Smith",
    "history": [
     {
      "gw": 1,
-     "pts": 38,
-     "total": 38,
-     "bench": 10,
+     "pts": 63,
+     "total": 63,
+     "bench": 1,
      "cost": 0,
      "tr": 0
     },
     {
      "gw": 2,
-     "pts": 96,
-     "total": 134,
-     "bench": 0,
-     "cost": 0,
-     "tr": 0
-    },
-    {
-     "gw": 3,
-     "pts": 71,
-     "total": 205,
-     "bench": 7,
-     "cost": 0,
-     "tr": 2
-    },
-    {
-     "gw": 4,
-     "pts": 86,
-     "total": 291,
-     "bench": 4,
-     "cost": 0,
-     "tr": 0
-    },
-    {
-     "gw": 5,
-     "pts": 39,
-     "total": 330,
+     "pts": 103,
+     "total": 166,
      "bench": 4,
      "cost": 0,
      "tr": 1
     },
     {
+     "gw": 3,
+     "pts": 72,
+     "total": 238,
+     "bench": 7,
+     "cost": 0,
+     "tr": 1
+    },
+    {
+     "gw": 4,
+     "pts": 82,
+     "total": 320,
+     "bench": 2,
+     "cost": 4,
+     "tr": 2
+    },
+    {
+     "gw": 5,
+     "pts": 56,
+     "total": 376,
+     "bench": 0,
+     "cost": 0,
+     "tr": 0
+    },
+    {
      "gw": 6,
-     "pts": 49,
-     "total": 379,
-     "bench": 4,
+     "pts": 61,
+     "total": 437,
+     "bench": 8,
      "cost": 0,
      "tr": 1
     },
     {
      "gw": 7,
-     "pts": 85,
-     "total": 464,
-     "bench": 7,
+     "pts": 64,
+     "total": 501,
+     "bench": 5,
      "cost": 0,
      "tr": 0
     },
     {
      "gw": 8,
-     "pts": 76,
-     "total": 540,
-     "bench": 5,
+     "pts": 47,
+     "total": 548,
+     "bench": 0,
      "cost": 0,
-     "tr": 2
+     "tr": 3
     },
     {
      "gw": 9,
-     "pts": 57,
-     "total": 597,
+     "pts": 63,
+     "total": 611,
      "bench": 5,
-     "cost": 0,
-     "tr": 1
+     "cost": 4,
+     "tr": 2
     },
     {
      "gw": 10,
-     "pts": 61,
-     "total": 658,
-     "bench": 0,
-     "cost": 0,
-     "tr": 1
+     "pts": 63,
+     "total": 674,
+     "bench": 5,
+     "cost": 4,
+     "tr": 2
     },
     {
      "gw": 11,
-     "pts": 59,
-     "total": 717,
-     "bench": 11,
-     "cost": 0,
-     "tr": 1
-    },
-    {
-     "gw": 12,
-     "pts": 42,
-     "total": 759,
+     "pts": 37,
+     "total": 711,
      "bench": 7,
      "cost": 0,
      "tr": 1
     },
     {
-     "gw": 13,
-     "pts": 36,
-     "total": 795,
-     "bench": 3,
+     "gw": 12,
+     "pts": 34,
+     "total": 745,
+     "bench": 10,
      "cost": 0,
      "tr": 0
+    },
+    {
+     "gw": 13,
+     "pts": 61,
+     "total": 806,
+     "bench": 3,
+     "cost": 0,
+     "tr": 2
     },
     {
      "gw": 14,
-     "pts": 52,
-     "total": 847,
-     "bench": 20,
+     "pts": 30,
+     "total": 836,
+     "bench": 7,
      "cost": 0,
-     "tr": 0
+     "tr": 1
     },
     {
      "gw": 15,
-     "pts": 29,
-     "total": 876,
-     "bench": 11,
+     "pts": 85,
+     "total": 921,
+     "bench": 0,
      "cost": 0,
      "tr": 1
     }
@@ -132,18 +132,6 @@
     {
      "name": "3xc",
      "gw": 3
-    },
-    {
-     "name": "freehit",
-     "gw": 4
-    },
-    {
-     "name": "bboost",
-     "gw": 10
-    },
-    {
-     "name": "wildcard",
-     "gw": 14
     }
    ]
   },
@@ -266,9 +254,9 @@
     },
     {
      "gw": 15,
-     "pts": 27,
-     "total": 868,
-     "bench": 17,
+     "pts": 42,
+     "total": 883,
+     "bench": 33,
      "cost": 0,
      "tr": 0
     }
@@ -289,260 +277,127 @@
    ]
   },
   {
-   "id": 6796606,
-   "team": "It Can FC",
-   "mgr": "Sam Smith",
+   "id": 3760404,
+   "team": "Kyle Josephs Army",
+   "mgr": "Alfie Harker",
    "history": [
     {
      "gw": 1,
-     "pts": 63,
-     "total": 63,
-     "bench": 1,
-     "cost": 0,
-     "tr": 0
-    },
-    {
-     "gw": 2,
-     "pts": 103,
-     "total": 166,
-     "bench": 4,
-     "cost": 0,
-     "tr": 1
-    },
-    {
-     "gw": 3,
-     "pts": 72,
-     "total": 238,
-     "bench": 7,
-     "cost": 0,
-     "tr": 1
-    },
-    {
-     "gw": 4,
-     "pts": 82,
-     "total": 320,
-     "bench": 2,
-     "cost": 4,
-     "tr": 2
-    },
-    {
-     "gw": 5,
-     "pts": 56,
-     "total": 376,
-     "bench": 0,
-     "cost": 0,
-     "tr": 0
-    },
-    {
-     "gw": 6,
-     "pts": 61,
-     "total": 437,
-     "bench": 8,
-     "cost": 0,
-     "tr": 1
-    },
-    {
-     "gw": 7,
-     "pts": 64,
-     "total": 501,
-     "bench": 5,
-     "cost": 0,
-     "tr": 0
-    },
-    {
-     "gw": 8,
-     "pts": 47,
-     "total": 548,
-     "bench": 0,
-     "cost": 0,
-     "tr": 3
-    },
-    {
-     "gw": 9,
-     "pts": 63,
-     "total": 611,
-     "bench": 5,
-     "cost": 4,
-     "tr": 2
-    },
-    {
-     "gw": 10,
-     "pts": 63,
-     "total": 674,
-     "bench": 5,
-     "cost": 4,
-     "tr": 2
-    },
-    {
-     "gw": 11,
-     "pts": 37,
-     "total": 711,
-     "bench": 7,
-     "cost": 0,
-     "tr": 1
-    },
-    {
-     "gw": 12,
-     "pts": 34,
-     "total": 745,
+     "pts": 38,
+     "total": 38,
      "bench": 10,
      "cost": 0,
      "tr": 0
     },
     {
-     "gw": 13,
-     "pts": 61,
-     "total": 806,
-     "bench": 3,
-     "cost": 0,
-     "tr": 2
-    },
-    {
-     "gw": 14,
-     "pts": 30,
-     "total": 836,
-     "bench": 7,
-     "cost": 0,
-     "tr": 1
-    },
-    {
-     "gw": 15,
-     "pts": 25,
-     "total": 861,
+     "gw": 2,
+     "pts": 96,
+     "total": 134,
      "bench": 0,
-     "cost": 0,
-     "tr": 1
-    }
-   ],
-   "chips": [
-    {
-     "name": "3xc",
-     "gw": 3
-    }
-   ]
-  },
-  {
-   "id": 3654355,
-   "team": "Van Hecke of a team",
-   "mgr": "James Barnett",
-   "history": [
-    {
-     "gw": 1,
-     "pts": 57,
-     "total": 57,
-     "bench": 2,
      "cost": 0,
      "tr": 0
     },
     {
-     "gw": 2,
+     "gw": 3,
+     "pts": 71,
+     "total": 205,
+     "bench": 7,
+     "cost": 0,
+     "tr": 2
+    },
+    {
+     "gw": 4,
+     "pts": 86,
+     "total": 291,
+     "bench": 4,
+     "cost": 0,
+     "tr": 0
+    },
+    {
+     "gw": 5,
+     "pts": 39,
+     "total": 330,
+     "bench": 4,
+     "cost": 0,
+     "tr": 1
+    },
+    {
+     "gw": 6,
+     "pts": 49,
+     "total": 379,
+     "bench": 4,
+     "cost": 0,
+     "tr": 1
+    },
+    {
+     "gw": 7,
+     "pts": 85,
+     "total": 464,
+     "bench": 7,
+     "cost": 0,
+     "tr": 0
+    },
+    {
+     "gw": 8,
      "pts": 76,
-     "total": 133,
-     "bench": 3,
+     "total": 540,
+     "bench": 5,
      "cost": 0,
-     "tr": 1
-    },
-    {
-     "gw": 3,
-     "pts": 66,
-     "total": 199,
-     "bench": 7,
-     "cost": 0,
-     "tr": 1
-    },
-    {
-     "gw": 4,
-     "pts": 80,
-     "total": 279,
-     "bench": 8,
-     "cost": 8,
-     "tr": 3
-    },
-    {
-     "gw": 5,
-     "pts": 47,
-     "total": 326,
-     "bench": 1,
-     "cost": 4,
-     "tr": 2
-    },
-    {
-     "gw": 6,
-     "pts": 68,
-     "total": 394,
-     "bench": 6,
-     "cost": 4,
-     "tr": 2
-    },
-    {
-     "gw": 7,
-     "pts": 64,
-     "total": 458,
-     "bench": 1,
-     "cost": 4,
-     "tr": 2
-    },
-    {
-     "gw": 8,
-     "pts": 41,
-     "total": 499,
-     "bench": 1,
-     "cost": 4,
      "tr": 2
     },
     {
      "gw": 9,
-     "pts": 58,
-     "total": 557,
-     "bench": 25,
-     "cost": 0,
-     "tr": 0
-    },
-    {
-     "gw": 10,
-     "pts": 58,
-     "total": 615,
-     "bench": 10,
-     "cost": 8,
-     "tr": 3
-    },
-    {
-     "gw": 11,
-     "pts": 24,
-     "total": 639,
-     "bench": 4,
+     "pts": 57,
+     "total": 597,
+     "bench": 5,
      "cost": 0,
      "tr": 1
     },
     {
-     "gw": 12,
-     "pts": 45,
-     "total": 684,
-     "bench": 16,
-     "cost": 0,
-     "tr": 0
-    },
-    {
-     "gw": 13,
-     "pts": 42,
-     "total": 726,
-     "bench": 16,
-     "cost": 4,
-     "tr": 2
-    },
-    {
-     "gw": 14,
-     "pts": 64,
-     "total": 790,
+     "gw": 10,
+     "pts": 61,
+     "total": 658,
      "bench": 0,
      "cost": 0,
      "tr": 1
     },
     {
+     "gw": 11,
+     "pts": 59,
+     "total": 717,
+     "bench": 11,
+     "cost": 0,
+     "tr": 1
+    },
+    {
+     "gw": 12,
+     "pts": 42,
+     "total": 759,
+     "bench": 7,
+     "cost": 0,
+     "tr": 1
+    },
+    {
+     "gw": 13,
+     "pts": 36,
+     "total": 795,
+     "bench": 3,
+     "cost": 0,
+     "tr": 0
+    },
+    {
+     "gw": 14,
+     "pts": 52,
+     "total": 847,
+     "bench": 20,
+     "cost": 0,
+     "tr": 0
+    },
+    {
      "gw": 15,
-     "pts": 32,
-     "total": 822,
-     "bench": 10,
+     "pts": 35,
+     "total": 882,
+     "bench": 21,
      "cost": 0,
      "tr": 1
     }
@@ -554,14 +409,14 @@
     },
     {
      "name": "freehit",
-     "gw": 9
-    },
-    {
-     "name": "wildcard",
-     "gw": 12
+     "gw": 4
     },
     {
      "name": "bboost",
+     "gw": 10
+    },
+    {
+     "name": "wildcard",
      "gw": 14
     }
    ]
@@ -685,9 +540,9 @@
     },
     {
      "gw": 15,
-     "pts": 20,
-     "total": 816,
-     "bench": 11,
+     "pts": 80,
+     "total": 876,
+     "bench": 14,
      "cost": 0,
      "tr": 1
     }
@@ -708,6 +563,151 @@
     {
      "name": "3xc",
      "gw": 15
+    }
+   ]
+  },
+  {
+   "id": 3654355,
+   "team": "Van Hecke of a team",
+   "mgr": "James Barnett",
+   "history": [
+    {
+     "gw": 1,
+     "pts": 57,
+     "total": 57,
+     "bench": 2,
+     "cost": 0,
+     "tr": 0
+    },
+    {
+     "gw": 2,
+     "pts": 76,
+     "total": 133,
+     "bench": 3,
+     "cost": 0,
+     "tr": 1
+    },
+    {
+     "gw": 3,
+     "pts": 66,
+     "total": 199,
+     "bench": 7,
+     "cost": 0,
+     "tr": 1
+    },
+    {
+     "gw": 4,
+     "pts": 80,
+     "total": 279,
+     "bench": 8,
+     "cost": 8,
+     "tr": 3
+    },
+    {
+     "gw": 5,
+     "pts": 47,
+     "total": 326,
+     "bench": 1,
+     "cost": 4,
+     "tr": 2
+    },
+    {
+     "gw": 6,
+     "pts": 68,
+     "total": 394,
+     "bench": 6,
+     "cost": 4,
+     "tr": 2
+    },
+    {
+     "gw": 7,
+     "pts": 64,
+     "total": 458,
+     "bench": 1,
+     "cost": 4,
+     "tr": 2
+    },
+    {
+     "gw": 8,
+     "pts": 41,
+     "total": 499,
+     "bench": 1,
+     "cost": 4,
+     "tr": 2
+    },
+    {
+     "gw": 9,
+     "pts": 58,
+     "total": 557,
+     "bench": 25,
+     "cost": 0,
+     "tr": 0
+    },
+    {
+     "gw": 10,
+     "pts": 58,
+     "total": 615,
+     "bench": 10,
+     "cost": 8,
+     "tr": 3
+    },
+    {
+     "gw": 11,
+     "pts": 24,
+     "total": 639,
+     "bench": 4,
+     "cost": 0,
+     "tr": 1
+    },
+    {
+     "gw": 12,
+     "pts": 45,
+     "total": 684,
+     "bench": 16,
+     "cost": 0,
+     "tr": 0
+    },
+    {
+     "gw": 13,
+     "pts": 42,
+     "total": 726,
+     "bench": 16,
+     "cost": 4,
+     "tr": 2
+    },
+    {
+     "gw": 14,
+     "pts": 64,
+     "total": 790,
+     "bench": 0,
+     "cost": 0,
+     "tr": 1
+    },
+    {
+     "gw": 15,
+     "pts": 64,
+     "total": 854,
+     "bench": 21,
+     "cost": 0,
+     "tr": 1
+    }
+   ],
+   "chips": [
+    {
+     "name": "3xc",
+     "gw": 3
+    },
+    {
+     "name": "freehit",
+     "gw": 9
+    },
+    {
+     "name": "wildcard",
+     "gw": 12
+    },
+    {
+     "name": "bboost",
+     "gw": 14
     }
    ]
   }
