@@ -1,6 +1,6 @@
 {
  "league": "The Great Shift",
- "updated": "2026-12-14T08:13+00:00",
+ "updated": "2026-12-15T07:49+00:00",
  "entries": [
   {
    "id": 6796606,
@@ -132,6 +132,151 @@
     {
      "name": "3xc",
      "gw": 3
+    }
+   ]
+  },
+  {
+   "id": 3760404,
+   "team": "Kyle Josephs Army",
+   "mgr": "Alfie Harker",
+   "history": [
+    {
+     "gw": 1,
+     "pts": 38,
+     "total": 38,
+     "bench": 10,
+     "cost": 0,
+     "tr": 0
+    },
+    {
+     "gw": 2,
+     "pts": 96,
+     "total": 134,
+     "bench": 0,
+     "cost": 0,
+     "tr": 0
+    },
+    {
+     "gw": 3,
+     "pts": 71,
+     "total": 205,
+     "bench": 7,
+     "cost": 0,
+     "tr": 2
+    },
+    {
+     "gw": 4,
+     "pts": 86,
+     "total": 291,
+     "bench": 4,
+     "cost": 0,
+     "tr": 0
+    },
+    {
+     "gw": 5,
+     "pts": 39,
+     "total": 330,
+     "bench": 4,
+     "cost": 0,
+     "tr": 1
+    },
+    {
+     "gw": 6,
+     "pts": 49,
+     "total": 379,
+     "bench": 4,
+     "cost": 0,
+     "tr": 1
+    },
+    {
+     "gw": 7,
+     "pts": 85,
+     "total": 464,
+     "bench": 7,
+     "cost": 0,
+     "tr": 0
+    },
+    {
+     "gw": 8,
+     "pts": 76,
+     "total": 540,
+     "bench": 5,
+     "cost": 0,
+     "tr": 2
+    },
+    {
+     "gw": 9,
+     "pts": 57,
+     "total": 597,
+     "bench": 5,
+     "cost": 0,
+     "tr": 1
+    },
+    {
+     "gw": 10,
+     "pts": 61,
+     "total": 658,
+     "bench": 0,
+     "cost": 0,
+     "tr": 1
+    },
+    {
+     "gw": 11,
+     "pts": 59,
+     "total": 717,
+     "bench": 11,
+     "cost": 0,
+     "tr": 1
+    },
+    {
+     "gw": 12,
+     "pts": 42,
+     "total": 759,
+     "bench": 7,
+     "cost": 0,
+     "tr": 1
+    },
+    {
+     "gw": 13,
+     "pts": 36,
+     "total": 795,
+     "bench": 3,
+     "cost": 0,
+     "tr": 0
+    },
+    {
+     "gw": 14,
+     "pts": 52,
+     "total": 847,
+     "bench": 20,
+     "cost": 0,
+     "tr": 0
+    },
+    {
+     "gw": 15,
+     "pts": 36,
+     "total": 883,
+     "bench": 23,
+     "cost": 0,
+     "tr": 1
+    }
+   ],
+   "chips": [
+    {
+     "name": "3xc",
+     "gw": 3
+    },
+    {
+     "name": "freehit",
+     "gw": 4
+    },
+    {
+     "name": "bboost",
+     "gw": 10
+    },
+    {
+     "name": "wildcard",
+     "gw": 14
     }
    ]
   },
@@ -277,151 +422,6 @@
    ]
   },
   {
-   "id": 3760404,
-   "team": "Kyle Josephs Army",
-   "mgr": "Alfie Harker",
-   "history": [
-    {
-     "gw": 1,
-     "pts": 38,
-     "total": 38,
-     "bench": 10,
-     "cost": 0,
-     "tr": 0
-    },
-    {
-     "gw": 2,
-     "pts": 96,
-     "total": 134,
-     "bench": 0,
-     "cost": 0,
-     "tr": 0
-    },
-    {
-     "gw": 3,
-     "pts": 71,
-     "total": 205,
-     "bench": 7,
-     "cost": 0,
-     "tr": 2
-    },
-    {
-     "gw": 4,
-     "pts": 86,
-     "total": 291,
-     "bench": 4,
-     "cost": 0,
-     "tr": 0
-    },
-    {
-     "gw": 5,
-     "pts": 39,
-     "total": 330,
-     "bench": 4,
-     "cost": 0,
-     "tr": 1
-    },
-    {
-     "gw": 6,
-     "pts": 49,
-     "total": 379,
-     "bench": 4,
-     "cost": 0,
-     "tr": 1
-    },
-    {
-     "gw": 7,
-     "pts": 85,
-     "total": 464,
-     "bench": 7,
-     "cost": 0,
-     "tr": 0
-    },
-    {
-     "gw": 8,
-     "pts": 76,
-     "total": 540,
-     "bench": 5,
-     "cost": 0,
-     "tr": 2
-    },
-    {
-     "gw": 9,
-     "pts": 57,
-     "total": 597,
-     "bench": 5,
-     "cost": 0,
-     "tr": 1
-    },
-    {
-     "gw": 10,
-     "pts": 61,
-     "total": 658,
-     "bench": 0,
-     "cost": 0,
-     "tr": 1
-    },
-    {
-     "gw": 11,
-     "pts": 59,
-     "total": 717,
-     "bench": 11,
-     "cost": 0,
-     "tr": 1
-    },
-    {
-     "gw": 12,
-     "pts": 42,
-     "total": 759,
-     "bench": 7,
-     "cost": 0,
-     "tr": 1
-    },
-    {
-     "gw": 13,
-     "pts": 36,
-     "total": 795,
-     "bench": 3,
-     "cost": 0,
-     "tr": 0
-    },
-    {
-     "gw": 14,
-     "pts": 52,
-     "total": 847,
-     "bench": 20,
-     "cost": 0,
-     "tr": 0
-    },
-    {
-     "gw": 15,
-     "pts": 35,
-     "total": 882,
-     "bench": 21,
-     "cost": 0,
-     "tr": 1
-    }
-   ],
-   "chips": [
-    {
-     "name": "3xc",
-     "gw": 3
-    },
-    {
-     "name": "freehit",
-     "gw": 4
-    },
-    {
-     "name": "bboost",
-     "gw": 10
-    },
-    {
-     "name": "wildcard",
-     "gw": 14
-    }
-   ]
-  },
-  {
    "id": 2817375,
    "team": "Take My Breath (A)",
    "mgr": "Will Manley",
@@ -540,8 +540,8 @@
     },
     {
      "gw": 15,
-     "pts": 80,
-     "total": 876,
+     "pts": 79,
+     "total": 875,
      "bench": 14,
      "cost": 0,
      "tr": 1
