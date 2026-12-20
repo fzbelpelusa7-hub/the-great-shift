@@ -1,6 +1,6 @@
 {
  "league": "The Great Shift",
- "updated": "2026-12-19T06:44+00:00",
+ "updated": "2026-12-20T06:46+00:00",
  "entries": [
   {
    "id": 6796606,
@@ -126,153 +126,24 @@
      "bench": 2,
      "cost": 0,
      "tr": 1
+    },
+    {
+     "gw": 16,
+     "pts": 41,
+     "total": 960,
+     "bench": 0,
+     "cost": 4,
+     "tr": 2
     }
    ],
    "chips": [
     {
      "name": "3xc",
      "gw": 3
-    }
-   ]
-  },
-  {
-   "id": 820767,
-   "team": "Djedful Konsaspences",
-   "mgr": "Rhys Jones",
-   "history": [
-    {
-     "gw": 1,
-     "pts": 97,
-     "total": 97,
-     "bench": 0,
-     "cost": 0,
-     "tr": 0
     },
-    {
-     "gw": 2,
-     "pts": 97,
-     "total": 194,
-     "bench": 4,
-     "cost": 0,
-     "tr": 0
-    },
-    {
-     "gw": 3,
-     "pts": 47,
-     "total": 241,
-     "bench": 7,
-     "cost": 0,
-     "tr": 1
-    },
-    {
-     "gw": 4,
-     "pts": 86,
-     "total": 327,
-     "bench": 8,
-     "cost": 0,
-     "tr": 2
-    },
-    {
-     "gw": 5,
-     "pts": 52,
-     "total": 379,
-     "bench": 14,
-     "cost": 0,
-     "tr": 0
-    },
-    {
-     "gw": 6,
-     "pts": 71,
-     "total": 450,
-     "bench": 7,
-     "cost": 0,
-     "tr": 2
-    },
-    {
-     "gw": 7,
-     "pts": 57,
-     "total": 507,
-     "bench": 4,
-     "cost": 0,
-     "tr": 0
-    },
-    {
-     "gw": 8,
-     "pts": 28,
-     "total": 535,
-     "bench": 7,
-     "cost": 0,
-     "tr": 1
-    },
-    {
-     "gw": 9,
-     "pts": 63,
-     "total": 598,
-     "bench": 12,
-     "cost": 0,
-     "tr": 2
-    },
-    {
-     "gw": 10,
-     "pts": 84,
-     "total": 682,
-     "bench": 9,
-     "cost": 0,
-     "tr": 1
-    },
-    {
-     "gw": 11,
-     "pts": 21,
-     "total": 703,
-     "bench": 11,
-     "cost": 0,
-     "tr": 1
-    },
-    {
-     "gw": 12,
-     "pts": 37,
-     "total": 740,
-     "bench": 10,
-     "cost": 0,
-     "tr": 1
-    },
-    {
-     "gw": 13,
-     "pts": 43,
-     "total": 783,
-     "bench": 4,
-     "cost": 0,
-     "tr": 1
-    },
-    {
-     "gw": 14,
-     "pts": 58,
-     "total": 841,
-     "bench": 12,
-     "cost": 0,
-     "tr": 0
-    },
-    {
-     "gw": 15,
-     "pts": 48,
-     "total": 889,
-     "bench": 27,
-     "cost": 0,
-     "tr": 0
-    }
-   ],
-   "chips": [
     {
      "name": "bboost",
-     "gw": 1
-    },
-    {
-     "name": "3xc",
-     "gw": 12
-    },
-    {
-     "name": "wildcard",
-     "gw": 14
+     "gw": 16
     }
    ]
   },
@@ -400,6 +271,14 @@
      "bench": 19,
      "cost": 0,
      "tr": 1
+    },
+    {
+     "gw": 16,
+     "pts": 67,
+     "total": 954,
+     "bench": 9,
+     "cost": 0,
+     "tr": 2
     }
    ],
    "chips": [
@@ -545,6 +424,14 @@
      "bench": 13,
      "cost": 0,
      "tr": 1
+    },
+    {
+     "gw": 16,
+     "pts": 41,
+     "total": 917,
+     "bench": 3,
+     "cost": 0,
+     "tr": 1
     }
    ],
    "chips": [
@@ -563,6 +450,155 @@
     {
      "name": "3xc",
      "gw": 15
+    }
+   ]
+  },
+  {
+   "id": 820767,
+   "team": "Djedful Konsaspences",
+   "mgr": "Rhys Jones",
+   "history": [
+    {
+     "gw": 1,
+     "pts": 97,
+     "total": 97,
+     "bench": 0,
+     "cost": 0,
+     "tr": 0
+    },
+    {
+     "gw": 2,
+     "pts": 97,
+     "total": 194,
+     "bench": 4,
+     "cost": 0,
+     "tr": 0
+    },
+    {
+     "gw": 3,
+     "pts": 47,
+     "total": 241,
+     "bench": 7,
+     "cost": 0,
+     "tr": 1
+    },
+    {
+     "gw": 4,
+     "pts": 86,
+     "total": 327,
+     "bench": 8,
+     "cost": 0,
+     "tr": 2
+    },
+    {
+     "gw": 5,
+     "pts": 52,
+     "total": 379,
+     "bench": 14,
+     "cost": 0,
+     "tr": 0
+    },
+    {
+     "gw": 6,
+     "pts": 71,
+     "total": 450,
+     "bench": 7,
+     "cost": 0,
+     "tr": 2
+    },
+    {
+     "gw": 7,
+     "pts": 57,
+     "total": 507,
+     "bench": 4,
+     "cost": 0,
+     "tr": 0
+    },
+    {
+     "gw": 8,
+     "pts": 28,
+     "total": 535,
+     "bench": 7,
+     "cost": 0,
+     "tr": 1
+    },
+    {
+     "gw": 9,
+     "pts": 63,
+     "total": 598,
+     "bench": 12,
+     "cost": 0,
+     "tr": 2
+    },
+    {
+     "gw": 10,
+     "pts": 84,
+     "total": 682,
+     "bench": 9,
+     "cost": 0,
+     "tr": 1
+    },
+    {
+     "gw": 11,
+     "pts": 21,
+     "total": 703,
+     "bench": 11,
+     "cost": 0,
+     "tr": 1
+    },
+    {
+     "gw": 12,
+     "pts": 37,
+     "total": 740,
+     "bench": 10,
+     "cost": 0,
+     "tr": 1
+    },
+    {
+     "gw": 13,
+     "pts": 43,
+     "total": 783,
+     "bench": 4,
+     "cost": 0,
+     "tr": 1
+    },
+    {
+     "gw": 14,
+     "pts": 58,
+     "total": 841,
+     "bench": 12,
+     "cost": 0,
+     "tr": 0
+    },
+    {
+     "gw": 15,
+     "pts": 48,
+     "total": 889,
+     "bench": 27,
+     "cost": 0,
+     "tr": 0
+    },
+    {
+     "gw": 16,
+     "pts": 24,
+     "total": 913,
+     "bench": 7,
+     "cost": 0,
+     "tr": 2
+    }
+   ],
+   "chips": [
+    {
+     "name": "bboost",
+     "gw": 1
+    },
+    {
+     "name": "3xc",
+     "gw": 12
+    },
+    {
+     "name": "wildcard",
+     "gw": 14
     }
    ]
   },
@@ -688,6 +724,14 @@
      "pts": 66,
      "total": 856,
      "bench": 19,
+     "cost": 0,
+     "tr": 1
+    },
+    {
+     "gw": 16,
+     "pts": 51,
+     "total": 907,
+     "bench": 26,
      "cost": 0,
      "tr": 1
     }
