@@ -1,6 +1,6 @@
 {
  "league": "The Great Shift",
- "updated": "2026-12-26T06:48+00:00",
+ "updated": "2026-12-27T06:48+00:00",
  "entries": [
   {
    "id": 6796606,
@@ -134,6 +134,14 @@
      "bench": 0,
      "cost": 4,
      "tr": 2
+    },
+    {
+     "gw": 17,
+     "pts": 34,
+     "total": 1039,
+     "bench": 8,
+     "cost": 0,
+     "tr": 0
     }
    ],
    "chips": [
@@ -144,6 +152,10 @@
     {
      "name": "bboost",
      "gw": 16
+    },
+    {
+     "name": "freehit",
+     "gw": 17
     }
    ]
   },
@@ -279,6 +291,14 @@
      "bench": 18,
      "cost": 0,
      "tr": 2
+    },
+    {
+     "gw": 17,
+     "pts": 55,
+     "total": 1030,
+     "bench": 4,
+     "cost": 0,
+     "tr": 0
     }
    ],
    "chips": [
@@ -430,6 +450,14 @@
      "pts": 95,
      "total": 971,
      "bench": 18,
+     "cost": 0,
+     "tr": 1
+    },
+    {
+     "gw": 17,
+     "pts": 57,
+     "total": 1028,
+     "bench": 17,
      "cost": 0,
      "tr": 1
     }
@@ -585,6 +613,14 @@
      "bench": 7,
      "cost": 0,
      "tr": 2
+    },
+    {
+     "gw": 17,
+     "pts": 51,
+     "total": 1001,
+     "bench": 6,
+     "cost": 0,
+     "tr": 0
     }
    ],
    "chips": [
@@ -734,6 +770,14 @@
      "bench": 26,
      "cost": 0,
      "tr": 1
+    },
+    {
+     "gw": 17,
+     "pts": 47,
+     "total": 977,
+     "bench": 15,
+     "cost": 4,
+     "tr": 2
     }
    ],
    "chips": [
