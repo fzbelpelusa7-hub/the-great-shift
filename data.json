@@ -1,6 +1,6 @@
 {
  "league": "The Great Shift",
- "updated": "2026-12-27T06:48+00:00",
+ "updated": "2026-12-28T07:16+00:00",
  "entries": [
   {
    "id": 6796606,
@@ -137,9 +137,9 @@
     },
     {
      "gw": 17,
-     "pts": 34,
-     "total": 1039,
-     "bench": 8,
+     "pts": 74,
+     "total": 1079,
+     "bench": 11,
      "cost": 0,
      "tr": 0
     }
@@ -156,167 +156,6 @@
     {
      "name": "freehit",
      "gw": 17
-    }
-   ]
-  },
-  {
-   "id": 3760404,
-   "team": "Kyle Josephs Army",
-   "mgr": "Alfie Harker",
-   "history": [
-    {
-     "gw": 1,
-     "pts": 38,
-     "total": 38,
-     "bench": 10,
-     "cost": 0,
-     "tr": 0
-    },
-    {
-     "gw": 2,
-     "pts": 96,
-     "total": 134,
-     "bench": 0,
-     "cost": 0,
-     "tr": 0
-    },
-    {
-     "gw": 3,
-     "pts": 71,
-     "total": 205,
-     "bench": 7,
-     "cost": 0,
-     "tr": 2
-    },
-    {
-     "gw": 4,
-     "pts": 86,
-     "total": 291,
-     "bench": 4,
-     "cost": 0,
-     "tr": 0
-    },
-    {
-     "gw": 5,
-     "pts": 39,
-     "total": 330,
-     "bench": 4,
-     "cost": 0,
-     "tr": 1
-    },
-    {
-     "gw": 6,
-     "pts": 49,
-     "total": 379,
-     "bench": 4,
-     "cost": 0,
-     "tr": 1
-    },
-    {
-     "gw": 7,
-     "pts": 85,
-     "total": 464,
-     "bench": 7,
-     "cost": 0,
-     "tr": 0
-    },
-    {
-     "gw": 8,
-     "pts": 76,
-     "total": 540,
-     "bench": 5,
-     "cost": 0,
-     "tr": 2
-    },
-    {
-     "gw": 9,
-     "pts": 57,
-     "total": 597,
-     "bench": 5,
-     "cost": 0,
-     "tr": 1
-    },
-    {
-     "gw": 10,
-     "pts": 61,
-     "total": 658,
-     "bench": 0,
-     "cost": 0,
-     "tr": 1
-    },
-    {
-     "gw": 11,
-     "pts": 59,
-     "total": 717,
-     "bench": 11,
-     "cost": 0,
-     "tr": 1
-    },
-    {
-     "gw": 12,
-     "pts": 42,
-     "total": 759,
-     "bench": 7,
-     "cost": 0,
-     "tr": 1
-    },
-    {
-     "gw": 13,
-     "pts": 36,
-     "total": 795,
-     "bench": 3,
-     "cost": 0,
-     "tr": 0
-    },
-    {
-     "gw": 14,
-     "pts": 52,
-     "total": 847,
-     "bench": 20,
-     "cost": 0,
-     "tr": 0
-    },
-    {
-     "gw": 15,
-     "pts": 40,
-     "total": 887,
-     "bench": 19,
-     "cost": 0,
-     "tr": 1
-    },
-    {
-     "gw": 16,
-     "pts": 88,
-     "total": 975,
-     "bench": 18,
-     "cost": 0,
-     "tr": 2
-    },
-    {
-     "gw": 17,
-     "pts": 55,
-     "total": 1030,
-     "bench": 4,
-     "cost": 0,
-     "tr": 0
-    }
-   ],
-   "chips": [
-    {
-     "name": "3xc",
-     "gw": 3
-    },
-    {
-     "name": "freehit",
-     "gw": 4
-    },
-    {
-     "name": "bboost",
-     "gw": 10
-    },
-    {
-     "name": "wildcard",
-     "gw": 14
     }
    ]
   },
@@ -455,9 +294,9 @@
     },
     {
      "gw": 17,
-     "pts": 57,
-     "total": 1028,
-     "bench": 17,
+     "pts": 70,
+     "total": 1041,
+     "bench": 18,
      "cost": 0,
      "tr": 1
     }
@@ -478,6 +317,167 @@
     {
      "name": "3xc",
      "gw": 15
+    }
+   ]
+  },
+  {
+   "id": 3760404,
+   "team": "Kyle Josephs Army",
+   "mgr": "Alfie Harker",
+   "history": [
+    {
+     "gw": 1,
+     "pts": 38,
+     "total": 38,
+     "bench": 10,
+     "cost": 0,
+     "tr": 0
+    },
+    {
+     "gw": 2,
+     "pts": 96,
+     "total": 134,
+     "bench": 0,
+     "cost": 0,
+     "tr": 0
+    },
+    {
+     "gw": 3,
+     "pts": 71,
+     "total": 205,
+     "bench": 7,
+     "cost": 0,
+     "tr": 2
+    },
+    {
+     "gw": 4,
+     "pts": 86,
+     "total": 291,
+     "bench": 4,
+     "cost": 0,
+     "tr": 0
+    },
+    {
+     "gw": 5,
+     "pts": 39,
+     "total": 330,
+     "bench": 4,
+     "cost": 0,
+     "tr": 1
+    },
+    {
+     "gw": 6,
+     "pts": 49,
+     "total": 379,
+     "bench": 4,
+     "cost": 0,
+     "tr": 1
+    },
+    {
+     "gw": 7,
+     "pts": 85,
+     "total": 464,
+     "bench": 7,
+     "cost": 0,
+     "tr": 0
+    },
+    {
+     "gw": 8,
+     "pts": 76,
+     "total": 540,
+     "bench": 5,
+     "cost": 0,
+     "tr": 2
+    },
+    {
+     "gw": 9,
+     "pts": 57,
+     "total": 597,
+     "bench": 5,
+     "cost": 0,
+     "tr": 1
+    },
+    {
+     "gw": 10,
+     "pts": 61,
+     "total": 658,
+     "bench": 0,
+     "cost": 0,
+     "tr": 1
+    },
+    {
+     "gw": 11,
+     "pts": 59,
+     "total": 717,
+     "bench": 11,
+     "cost": 0,
+     "tr": 1
+    },
+    {
+     "gw": 12,
+     "pts": 42,
+     "total": 759,
+     "bench": 7,
+     "cost": 0,
+     "tr": 1
+    },
+    {
+     "gw": 13,
+     "pts": 36,
+     "total": 795,
+     "bench": 3,
+     "cost": 0,
+     "tr": 0
+    },
+    {
+     "gw": 14,
+     "pts": 52,
+     "total": 847,
+     "bench": 20,
+     "cost": 0,
+     "tr": 0
+    },
+    {
+     "gw": 15,
+     "pts": 40,
+     "total": 887,
+     "bench": 19,
+     "cost": 0,
+     "tr": 1
+    },
+    {
+     "gw": 16,
+     "pts": 88,
+     "total": 975,
+     "bench": 18,
+     "cost": 0,
+     "tr": 2
+    },
+    {
+     "gw": 17,
+     "pts": 62,
+     "total": 1037,
+     "bench": 4,
+     "cost": 0,
+     "tr": 0
+    }
+   ],
+   "chips": [
+    {
+     "name": "3xc",
+     "gw": 3
+    },
+    {
+     "name": "freehit",
+     "gw": 4
+    },
+    {
+     "name": "bboost",
+     "gw": 10
+    },
+    {
+     "name": "wildcard",
+     "gw": 14
     }
    ]
   },
@@ -616,8 +616,8 @@
     },
     {
      "gw": 17,
-     "pts": 51,
-     "total": 1001,
+     "pts": 65,
+     "total": 1015,
      "bench": 6,
      "cost": 0,
      "tr": 0
@@ -773,8 +773,8 @@
     },
     {
      "gw": 17,
-     "pts": 47,
-     "total": 977,
+     "pts": 61,
+     "total": 991,
      "bench": 15,
      "cost": 4,
      "tr": 2
