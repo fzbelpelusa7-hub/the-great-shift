@@ -1,6 +1,6 @@
 {
  "league": "The Great Shift",
- "updated": "2026-12-29T07:12+00:00",
+ "updated": "2026-12-30T06:58+00:00",
  "entries": [
   {
    "id": 6796606,
@@ -142,6 +142,14 @@
      "bench": 11,
      "cost": 0,
      "tr": 0
+    },
+    {
+     "gw": 18,
+     "pts": 10,
+     "total": 1089,
+     "bench": 9,
+     "cost": 0,
+     "tr": 0
     }
    ],
    "chips": [
@@ -156,6 +164,10 @@
     {
      "name": "freehit",
      "gw": 17
+    },
+    {
+     "name": "wildcard",
+     "gw": 18
     }
    ]
   },
@@ -299,6 +311,14 @@
      "bench": 18,
      "cost": 0,
      "tr": 1
+    },
+    {
+     "gw": 18,
+     "pts": 17,
+     "total": 1058,
+     "bench": 4,
+     "cost": 4,
+     "tr": 2
     }
    ],
    "chips": [
@@ -460,6 +480,14 @@
      "bench": 4,
      "cost": 0,
      "tr": 0
+    },
+    {
+     "gw": 18,
+     "pts": 13,
+     "total": 1050,
+     "bench": 12,
+     "cost": 0,
+     "tr": 2
     }
    ],
    "chips": [
@@ -621,6 +649,14 @@
      "bench": 6,
      "cost": 0,
      "tr": 0
+    },
+    {
+     "gw": 18,
+     "pts": 23,
+     "total": 1038,
+     "bench": 5,
+     "cost": 0,
+     "tr": 1
     }
    ],
    "chips": [
@@ -778,6 +814,14 @@
      "bench": 15,
      "cost": 4,
      "tr": 2
+    },
+    {
+     "gw": 18,
+     "pts": 0,
+     "total": 991,
+     "bench": 7,
+     "cost": 0,
+     "tr": 1
     }
    ],
    "chips": [
