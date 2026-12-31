@@ -1,6 +1,6 @@
 {
  "league": "The Great Shift",
- "updated": "2026-12-30T06:58+00:00",
+ "updated": "2026-12-31T07:00+00:00",
  "entries": [
   {
    "id": 6796606,
@@ -145,9 +145,9 @@
     },
     {
      "gw": 18,
-     "pts": 10,
-     "total": 1089,
-     "bench": 9,
+     "pts": 62,
+     "total": 1141,
+     "bench": 15,
      "cost": 0,
      "tr": 0
     }
@@ -168,175 +168,6 @@
     {
      "name": "wildcard",
      "gw": 18
-    }
-   ]
-  },
-  {
-   "id": 2817375,
-   "team": "Take My Breath (A)",
-   "mgr": "Will Manley",
-   "history": [
-    {
-     "gw": 1,
-     "pts": 51,
-     "total": 51,
-     "bench": 4,
-     "cost": 0,
-     "tr": 0
-    },
-    {
-     "gw": 2,
-     "pts": 90,
-     "total": 141,
-     "bench": 10,
-     "cost": 0,
-     "tr": 1
-    },
-    {
-     "gw": 3,
-     "pts": 45,
-     "total": 186,
-     "bench": 4,
-     "cost": 0,
-     "tr": 1
-    },
-    {
-     "gw": 4,
-     "pts": 75,
-     "total": 261,
-     "bench": 9,
-     "cost": 0,
-     "tr": 0
-    },
-    {
-     "gw": 5,
-     "pts": 36,
-     "total": 297,
-     "bench": 9,
-     "cost": 0,
-     "tr": 1
-    },
-    {
-     "gw": 6,
-     "pts": 76,
-     "total": 373,
-     "bench": 7,
-     "cost": 0,
-     "tr": 1
-    },
-    {
-     "gw": 7,
-     "pts": 73,
-     "total": 446,
-     "bench": 3,
-     "cost": 0,
-     "tr": 1
-    },
-    {
-     "gw": 8,
-     "pts": 45,
-     "total": 491,
-     "bench": 2,
-     "cost": 0,
-     "tr": 1
-    },
-    {
-     "gw": 9,
-     "pts": 70,
-     "total": 561,
-     "bench": 4,
-     "cost": 0,
-     "tr": 0
-    },
-    {
-     "gw": 10,
-     "pts": 59,
-     "total": 620,
-     "bench": 8,
-     "cost": 0,
-     "tr": 0
-    },
-    {
-     "gw": 11,
-     "pts": 32,
-     "total": 652,
-     "bench": 8,
-     "cost": 0,
-     "tr": 2
-    },
-    {
-     "gw": 12,
-     "pts": 66,
-     "total": 718,
-     "bench": 0,
-     "cost": 0,
-     "tr": 1
-    },
-    {
-     "gw": 13,
-     "pts": 37,
-     "total": 755,
-     "bench": 5,
-     "cost": 0,
-     "tr": 1
-    },
-    {
-     "gw": 14,
-     "pts": 41,
-     "total": 796,
-     "bench": 9,
-     "cost": 4,
-     "tr": 2
-    },
-    {
-     "gw": 15,
-     "pts": 80,
-     "total": 876,
-     "bench": 13,
-     "cost": 0,
-     "tr": 1
-    },
-    {
-     "gw": 16,
-     "pts": 95,
-     "total": 971,
-     "bench": 18,
-     "cost": 0,
-     "tr": 1
-    },
-    {
-     "gw": 17,
-     "pts": 70,
-     "total": 1041,
-     "bench": 18,
-     "cost": 0,
-     "tr": 1
-    },
-    {
-     "gw": 18,
-     "pts": 17,
-     "total": 1058,
-     "bench": 4,
-     "cost": 4,
-     "tr": 2
-    }
-   ],
-   "chips": [
-    {
-     "name": "freehit",
-     "gw": 4
-    },
-    {
-     "name": "wildcard",
-     "gw": 9
-    },
-    {
-     "name": "bboost",
-     "gw": 12
-    },
-    {
-     "name": "3xc",
-     "gw": 15
     }
    ]
   },
@@ -483,9 +314,9 @@
     },
     {
      "gw": 18,
-     "pts": 13,
-     "total": 1050,
-     "bench": 12,
+     "pts": 58,
+     "total": 1095,
+     "bench": 15,
      "cost": 0,
      "tr": 2
     }
@@ -506,6 +337,175 @@
     {
      "name": "wildcard",
      "gw": 14
+    }
+   ]
+  },
+  {
+   "id": 2817375,
+   "team": "Take My Breath (A)",
+   "mgr": "Will Manley",
+   "history": [
+    {
+     "gw": 1,
+     "pts": 51,
+     "total": 51,
+     "bench": 4,
+     "cost": 0,
+     "tr": 0
+    },
+    {
+     "gw": 2,
+     "pts": 90,
+     "total": 141,
+     "bench": 10,
+     "cost": 0,
+     "tr": 1
+    },
+    {
+     "gw": 3,
+     "pts": 45,
+     "total": 186,
+     "bench": 4,
+     "cost": 0,
+     "tr": 1
+    },
+    {
+     "gw": 4,
+     "pts": 75,
+     "total": 261,
+     "bench": 9,
+     "cost": 0,
+     "tr": 0
+    },
+    {
+     "gw": 5,
+     "pts": 36,
+     "total": 297,
+     "bench": 9,
+     "cost": 0,
+     "tr": 1
+    },
+    {
+     "gw": 6,
+     "pts": 76,
+     "total": 373,
+     "bench": 7,
+     "cost": 0,
+     "tr": 1
+    },
+    {
+     "gw": 7,
+     "pts": 73,
+     "total": 446,
+     "bench": 3,
+     "cost": 0,
+     "tr": 1
+    },
+    {
+     "gw": 8,
+     "pts": 45,
+     "total": 491,
+     "bench": 2,
+     "cost": 0,
+     "tr": 1
+    },
+    {
+     "gw": 9,
+     "pts": 70,
+     "total": 561,
+     "bench": 4,
+     "cost": 0,
+     "tr": 0
+    },
+    {
+     "gw": 10,
+     "pts": 59,
+     "total": 620,
+     "bench": 8,
+     "cost": 0,
+     "tr": 0
+    },
+    {
+     "gw": 11,
+     "pts": 32,
+     "total": 652,
+     "bench": 8,
+     "cost": 0,
+     "tr": 2
+    },
+    {
+     "gw": 12,
+     "pts": 66,
+     "total": 718,
+     "bench": 0,
+     "cost": 0,
+     "tr": 1
+    },
+    {
+     "gw": 13,
+     "pts": 37,
+     "total": 755,
+     "bench": 5,
+     "cost": 0,
+     "tr": 1
+    },
+    {
+     "gw": 14,
+     "pts": 41,
+     "total": 796,
+     "bench": 9,
+     "cost": 4,
+     "tr": 2
+    },
+    {
+     "gw": 15,
+     "pts": 80,
+     "total": 876,
+     "bench": 13,
+     "cost": 0,
+     "tr": 1
+    },
+    {
+     "gw": 16,
+     "pts": 95,
+     "total": 971,
+     "bench": 18,
+     "cost": 0,
+     "tr": 1
+    },
+    {
+     "gw": 17,
+     "pts": 70,
+     "total": 1041,
+     "bench": 18,
+     "cost": 0,
+     "tr": 1
+    },
+    {
+     "gw": 18,
+     "pts": 39,
+     "total": 1080,
+     "bench": 9,
+     "cost": 4,
+     "tr": 2
+    }
+   ],
+   "chips": [
+    {
+     "name": "freehit",
+     "gw": 4
+    },
+    {
+     "name": "wildcard",
+     "gw": 9
+    },
+    {
+     "name": "bboost",
+     "gw": 12
+    },
+    {
+     "name": "3xc",
+     "gw": 15
     }
    ]
   },
@@ -652,9 +652,9 @@
     },
     {
      "gw": 18,
-     "pts": 23,
-     "total": 1038,
-     "bench": 5,
+     "pts": 51,
+     "total": 1066,
+     "bench": 8,
      "cost": 0,
      "tr": 1
     }
@@ -817,9 +817,9 @@
     },
     {
      "gw": 18,
-     "pts": 0,
-     "total": 991,
-     "bench": 7,
+     "pts": 67,
+     "total": 1058,
+     "bench": 14,
      "cost": 0,
      "tr": 1
     }
